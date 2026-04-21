@@ -1,0 +1,16 @@
+; Application scatter file for STM32F103C8T6 (64KB Flash / 20KB RAM)
+; BOOT区:  0x08000000 ~ 0x08005FFF (24KB)
+; 参数区:  0x08006000 ~ 0x08006FFF (4KB)
+; 运行区:  0x08007000 ~ 0x0800FFFF (36KB for APP)
+
+LR_IROM1 0x08007000 0x00009000  {    ; 36KB app region
+  ER_IROM1 0x08007000 0x00009000  {
+   *.o (RESET, +First)
+   *(InRoot$$Sections)
+   .ANY (+RO)
+  }
+  RW_IRAM1 0x20000000 0x00005000  {  ; 20KB RAM
+   .ANY (+RW +ZI)
+  }
+}
+

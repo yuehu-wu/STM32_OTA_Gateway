@@ -1,0 +1,130 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.25.0.0
+Copyright (C) 2017 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: w y, yy, LIC=TIVNB-2RWVJ-JJL6S-LXV61-ITF52-DU3LB
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.25.0.0
+Toolchain Path:  E:\keil5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 6 (build 750)
+Assembler:       Armasm.exe V5.06 update 6 (build 750)
+Linker/Locator:  ArmLink.exe V5.06 update 6 (build 750)
+Library Manager: ArmAr.exe V5.06 update 6 (build 750)
+Hex Converter:   FromElf.exe V5.06 update 6 (build 750)
+CPU DLL:         SARMCM3.DLL V5.25.0.0
+Dialog DLL:      DCM.DLL V1.17.0.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.0.1.0
+Dialog DLL:      TCM.DLL V1.34.0.0
+ 
+<h2>Project:</h2>
+E:\IAP-OTA\IAP-OTA-Project\MDK-ARM\IAP-OTA-Project.uvprojx
+Project File Date:  04/02/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 6 (build 750)', folder: 'E:\keil5\ARM\ARMCC\Bin'
+Rebuild target 'App'
+assembling startup_stm32f103xb.s...
+compiling iap_image.c...
+compiling app_tasks.c...
+compiling oldbootloader.c...
+compiling stm32f1xx_it.c...
+compiling tiny_rtos.c...
+compiling stm32f1xx_hal_msp.c...
+compiling bootloader.c...
+../Core/Src/bootloader.c(272): warning:  #546-D: transfer of control bypasses initialization of:
+            variable "wifi_cfg"  (declared at line 280)
+          goto JUMP_TO_APP; 
+          ^
+../Core/Src/bootloader.c(330): warning:  #1-D: last line of file ends without a newline
+  }
+../Core/Src/bootloader.c(21): warning:  #177-D: variable "g_ota"  was declared but never referenced
+  static OtaCtx_t g_ota = {0};
+../Core/Src/bootloader.c: 3 warnings, 0 errors
+compiling iap_flags.c...
+compiling stm32f1xx_hal.c...
+compiling stm32f1xx_hal_rcc_ex.c...
+compiling stm32f1xx_hal_gpio_ex.c...
+compiling stm32f1xx_hal_cortex.c...
+compiling main.c...
+../Core/Src/main.c(379): warning:  #177-D: variable "test_buf"  was declared but never referenced
+    uint8_t test_buf[64];
+../Core/Src/main.c(380): warning:  #177-D: variable "test_len"  was declared but never referenced
+    uint16_t test_len = 0;
+../Core/Src/main.c(381): warning:  #177-D: variable "test_data"  was declared but never referenced
+    uint8_t test_data[10] = {0x01, 0x02, 0x03, 0x04, 0x05, 0x06, 0x07, 0x08, 0x09, 0x0A};
+../Core/Src/main.c(211): warning:  #177-D: function "System_Process"  was declared but never referenced
+  static void System_Process(void)
+../Core/Src/main.c: 4 warnings, 0 errors
+compiling stm32f1xx_hal_rcc.c...
+compiling stm32f1xx_hal_gpio.c...
+compiling stm32f1xx_hal_pwr.c...
+compiling stm32f1xx_hal_flash.c...
+compiling stm32f1xx_hal_dma.c...
+compiling stm32f1xx_hal_flash_ex.c...
+compiling stm32f1xx_hal_exti.c...
+compiling system_stm32f1xx.c...
+compiling stm32f1xx_hal_uart.c...
+compiling stm32f1xx_hal_spi.c...
+compiling comm_interface.c...
+compiling w25q64.c...
+compiling stm32f1xx_hal_tim_ex.c...
+compiling wifi_module.c...
+Interface\wifi_module.c(20): warning:  #188-D: enumerated type mixed with another type
+  static WiFi_Info_t g_wifi_info = {0};
+Interface\wifi_module.c(18): warning:  #550-D: variable "g_wifi_module_type"  was set but never used
+  static WiFi_Module_Type_t g_wifi_module_type = WIFI_MODULE_ESP8266;
+Interface\wifi_module.c(147): warning:  #177-D: function "WiFi_FlushRxBuffer"  was declared but never referenced
+  static void WiFi_FlushRxBuffer(void)
+Interface\wifi_module.c(41): warning:  #550-D: variable "g_rx_callback"  was set but never used
+  static WiFi_RxCallback_t g_rx_callback = NULL;
+Interface\wifi_module.c: 4 warnings, 0 errors
+compiling ethernet_driver.c...
+Interface\ethernet_driver.c(16): warning:  #188-D: enumerated type mixed with another type
+  static Ethernet_Conn_Info_t g_eth_info = {0};
+Interface\ethernet_driver.c: 1 warning, 0 errors
+compiling w5500.c...
+Interface\w5500.c(82): warning:  #177-D: function "W5500_SPI_Read"  was declared but never referenced
+  static W5500_Status_t W5500_SPI_Read(const uint8_t *tx_hdr, uint8_t *rx, uint16_t len)
+Interface\w5500.c(155): warning:  #177-D: function "w5500_sn_rx_buf_base"  was declared but never referenced
+  static uint16_t w5500_sn_rx_buf_base(uint8_t sn) { return 0; }
+Interface\w5500.c(156): warning:  #177-D: function "w5500_sn_tx_buf_base"  was declared but never referenced
+  static uint16_t w5500_sn_tx_buf_base(uint8_t sn) { return 0; }
+Interface\w5500.c(188): warning:  #177-D: function "W5500_Socket_ReadBuf"  was declared but never referenced
+  static void W5500_Socket_ReadBuf(uint8_t sn, uint16_t offset, uint8_t *data, uint16_t len)
+Interface\w5500.c: 4 warnings, 0 errors
+compiling stm32f1xx_hal_tim.c...
+linking...
+Program Size: Code=17492 RO-data=928 RW-data=88 ZI-data=6320  
+FromELF: creating hex file...
+After Build - User command #1: fromelf.exe --bin -o "App\app_target.bin" "App\app_target.axf"
+"App\app_target.axf" - 0 Error(s), 16 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.2.0.pack
+                ARM.CMSIS.5.2.0
+                CMSIS (Cortex Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.0.2
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32F1xx_DFP.2.4.1.pack
+                Keil.STM32F1xx_DFP.2.4.1
+                STMicroelectronics STM32F1 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  .\RTE\_App
+  E:\keil5\ARM\PACK\ARM\CMSIS\5.2.0\CMSIS\Include
+  E:\keil5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:5.0.2
+Build Time Elapsed:  00:00:09
+</pre>
+</body>
+</html>

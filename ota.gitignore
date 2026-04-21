@@ -1,0 +1,29 @@
+# 忽略 Keil 编译产生的中间文件
+*.o
+*.d
+*.crf
+*.htm
+*.dep
+*.map
+*.lst
+*.axf
+*.hex
+*.bin
+Objects/
+Listings/
+DebugConfig/
+
+# 忽略 STM32CubeIDE / Eclipse 的临时文件
+.settings/
+Debug/
+Release/
+bin/
+obj/
+
+# 忽略 VS Code 的配置
+.vscode/
+
+# 忽略 Python 编译产生的缓存（如果你把 Python 脚本也放在一起）
+__pycache__/
+*.py[cod]
+*$py.class
